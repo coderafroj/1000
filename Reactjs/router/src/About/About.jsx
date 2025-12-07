@@ -1,9 +1,10 @@
+import afu from '../assets/AFROJ.jpg'
 export default function About(){
   return(
    <div className="w-full">
      <div className="w-full flex flex-col md:flex-row justify-center items-center gap-4" >
       <div className="w-1/2 flex justify-center items-center">
-        <div className="w-56"><img className="rounded-2xl" src="https:images.pexels.com/photos/33402174/pexels-photo-33402174.jpeg"/></div>
+        <div className="w-56"><img className="rounded-2xl" src={afu}/></div>
       </div> 
       <div className="md:w-1/2 w-full  capitalize">
         <h2 className="mb-4 uppercase font-semibold">CODERAFROJ</h2>
